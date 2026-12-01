@@ -1,0 +1,25 @@
+HOPE ANCHORS ENTERPRISE - INSTALLABLE APP
+
+1. PUBLISH THE FOLDER (free, about 5 minutes) - choose ONE:
+
+   A) Netlify Drop (simplest)
+      - Go to https://app.netlify.com/drop and sign up / log in (free).
+      - Drag this whole folder (the one containing index.html) onto the page.
+      - You get a link such as https://something.netlify.app . Open Site configuration > Change site name to make it nicer.
+
+   B) GitHub Pages
+      - Create a free GitHub account and a new public repository (for example "ha-app").
+      - Click "Add file > Upload files", drop everything in this folder (keep the icons folder), and commit.
+      - Go to Settings > Pages, set Source to "Deploy from a branch", branch "main", folder "/ (root)", and Save.
+      - After a minute your link is https://YOURNAME.github.io/ha-app/
+
+2. INSTALL ON A PHONE
+   - Android: open the link in Chrome, log in screen shows "INSTALL APP ON THIS PHONE" (or use the Chrome menu: Install app).
+   - iPhone / iPad: open the link in Safari, tap Share, then "Add to Home Screen".
+   The HA logo appears as the app icon.
+
+3. IF THE GOOGLE SCRIPT LINK EVER CHANGES
+   Open config.js, replace the API_URL line with the new link, and publish the folder again.
+
+4. AFTER YOU UPDATE THE GOOGLE SCRIPT
+   Deploy > Manage deployments > pencil > New version > Deploy. The link stays the same, nothing to change here.
